@@ -33,6 +33,7 @@
         "PORTALS": "Portails",
         "ROUTES": "Parcours",
         "LABELS": "Étiquettes",
+        "ACCESSIBILITIES": "Types d'accessibilité",
         "IN_BBOX": "Dans la Bbox",
         "TREK_IDS": "IDs d'itinéraires",
         "OUTDOOR_SITE_IDS": "IDs de sites outdoor",

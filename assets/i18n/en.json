@@ -33,6 +33,7 @@
         "PORTALS": "Portals",
         "ROUTES": "Routes",
         "LABELS": "Labels",
+        "ACCESSIBILITIES": "Accessibility types",
         "IN_BBOX": "In Bbox",
         "TREK_IDS": "Trek IDs",
         "OUTDOOR_SITE_IDS": "Outdoor site IDs",
