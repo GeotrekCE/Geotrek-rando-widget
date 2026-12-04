@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.39.0](https://github.com/GeotrekCE/Geotrek-rando-widget/compare/0.38.0...0.39.0) (2026-12-04)
+
+
+### Features
+
+* add accessibilities parameter to filter treks (closes [#234](https://github.com/GeotrekCE/Geotrek-rando-widget/issues/234)) ([b57d19f](https://github.com/GeotrekCE/Geotrek-rando-widget/commit/b57d19f1b934f1a98230fb7f1e31019aa72643e9))
+
 ## [0.38.0](https://github.com/GeotrekCE/Geotrek-rando-widget/compare/0.37.0...0.38.0) (2026-11-27)
 
 
