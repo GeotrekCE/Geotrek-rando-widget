@@ -21,6 +21,7 @@ export class GrwTreksProvider {
   @Prop() routes: string;
   @Prop() practices: string;
   @Prop() labels: string;
+  @Prop() accessibilities: string;
   @Prop() ids: string;
   @Prop() offline = false;
 
@@ -44,6 +45,7 @@ export class GrwTreksProvider {
     state.routesFromProviders = this.routes;
     state.practicesFromProviders = this.practices;
     state.labelsFromProviders = this.labels;
+    state.accessibilitiesFromProviders = this.accessibilities;
     state.trekIdsFromProviders = this.ids;
 
     this.handleTreks();
@@ -124,6 +126,7 @@ export class GrwTreksProvider {
         this.routes,
         this.practices,
         this.labels,
+        this.accessibilities,
         this.ids,
         this.init,
       ),

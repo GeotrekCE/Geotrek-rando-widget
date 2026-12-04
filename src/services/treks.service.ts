@@ -8,7 +8,7 @@ export function getTrekGeometry(id: number) {
   );
 }
 
-export function getTreksList(api, language, inBbox, cities, districts, structures, themes, portals, routes, practices, labels, ids, init) {
+export function getTreksList(api, language, inBbox, cities, districts, structures, themes, portals, routes, practices, labels, accessibilities, ids, init) {
   let treksRequest = `${api}trek/?language=${language}&published=true`;
   const normalizedIds = normalizeIds(ids);
 
@@ -24,6 +24,7 @@ export function getTreksList(api, language, inBbox, cities, districts, structure
     routes && (treksRequest += `&routes=${routes}`);
     practices && (treksRequest += `&practices=${practices}`);
     labels && (treksRequest += `&labels=${labels}`);
+    accessibilities && (treksRequest += `&accessibilities=${accessibilities}`);
   }
 
   treksRequest += `&fields=id,name,attachments,description_teaser,difficulty,duration,ascent,length_2d,practice,themes,route,departure,departure_city,departure_geom,cities,accessibilities,labels,districts`;

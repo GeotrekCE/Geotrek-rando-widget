@@ -59,6 +59,7 @@ Ce tableau liste l'ensemble des paramètres disponibles pour la configuration du
 | `cities`            | `cities`             | Filtrer les contenus de la liste den fonction d'une ou plusieurs communes à partir d'une liste d'identifiants (ex: 1,2,8,9)      | `string`  | `undefined` |
 | `districts`         | `districts`          | Filtrer les contenus de la liste en fonction d'un ou plusieurs secteurs à partir d'une liste d'identifiants (ex: 1,2,3)          | `string`  | `undefined` |
 | `labels`            | `labels`             | Filtrer les itinéraires dans la liste en fonction des étiquettes à partir d'une liste d'identifiants (ex: 1,3)                   | `string`  | `undefined` |
+| `accessibilities`   | `accessibilities`    | Filtrer les itinéraires de la liste en fonction de leur type d'accessibilité à partir d'une liste d'identifiants (ex: 1,2)       | `string`  | `undefined` |
 | `portals`           | `portals`            | Filtrer les contenus de la liste en fonction du ou des portails à partir d'une liste d'identifiants (ex: 2)                      | `string`  | `undefined` |
 | `practices`         | `practices`          | Filtrer les itinéraires de la liste en fonction de leur pratique à partir d'une liste d'identifiants (ex: 1,3,5)                 | `string`  | `undefined` |
 | `outdoorPractices`  | `outdoor-practices`  | Filtrer les sites outdoor de la liste en fonction de leur pratique à partir d'une liste d'identifiants (ex: 1,3,5)               | `string`  | `undefined` |

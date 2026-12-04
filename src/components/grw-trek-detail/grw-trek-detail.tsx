@@ -799,6 +799,7 @@ export class GrwTrekDetail {
           state.routesFromProviders,
           state.practicesFromProviders,
           state.labelsFromProviders,
+          state.accessibilitiesFromProviders,
           state.trekIdsFromProviders,
           init,
         );

@@ -9,6 +9,7 @@ import { InformationDesk, Mode, OutdoorCourse, OutdoorSite, Poi, SensitiveArea, 
 export { InformationDesk, Mode, OutdoorCourse, OutdoorSite, Poi, SensitiveArea, TouristicContent, TouristicEvent, Trek } from "./types/types";
 export namespace Components {
     interface GrwApp {
+        "accessibilities": string;
         "api": string;
         /**
           * @default '100vh'
@@ -1169,6 +1170,7 @@ export namespace Components {
         "weather": boolean;
     }
     interface GrwTrekProvider {
+        "accessibilities": string;
         "api": string;
         "cities": string;
         "districts": string;
@@ -1229,6 +1231,7 @@ export namespace Components {
         "isLargeView": boolean;
     }
     interface GrwTreksProvider {
+        "accessibilities": string;
         "api": string;
         "cities": string;
         "districts": string;
@@ -1788,6 +1791,7 @@ declare global {
 }
 declare namespace LocalJSX {
     interface GrwApp {
+        "accessibilities"?: string;
         "api"?: string;
         /**
           * @default '100vh'
@@ -3004,6 +3008,7 @@ declare namespace LocalJSX {
         "weather"?: boolean;
     }
     interface GrwTrekProvider {
+        "accessibilities"?: string;
         "api"?: string;
         "cities"?: string;
         "districts"?: string;
@@ -3064,6 +3069,7 @@ declare namespace LocalJSX {
         "isLargeView"?: boolean;
     }
     interface GrwTreksProvider {
+        "accessibilities"?: string;
         "api"?: string;
         "cities"?: string;
         "districts"?: string;
@@ -3100,6 +3106,7 @@ declare namespace LocalJSX {
         "practices": string;
         "outdoorPractices": string;
         "labels": string;
+        "accessibilities": string;
         "trekIds": string;
         "outdoorSiteIds": string;
         "touristicContentIds": string;
@@ -3518,6 +3525,7 @@ declare namespace LocalJSX {
         "routes": string;
         "practices": string;
         "labels": string;
+        "accessibilities": string;
         "ids": string;
         "signages": boolean;
     }
@@ -3544,6 +3552,7 @@ declare namespace LocalJSX {
         "routes": string;
         "practices": string;
         "labels": string;
+        "accessibilities": string;
         "ids": string;
         "offline": boolean;
     }

@@ -46,6 +46,7 @@ export class GrwApp {
   @Prop() practices: string;
   @Prop() outdoorPractices: string;
   @Prop() labels: string;
+  @Prop() accessibilities: string;
   @Prop() trekIds: string;
   @Prop() outdoorSiteIds: string;
   @Prop() touristicContentIds: string;
@@ -527,6 +528,7 @@ export class GrwApp {
             routes={this.routes}
             practices={this.practices}
             labels={this.labels}
+            accessibilities={this.accessibilities}
             ids={this.trekIds}
           ></grw-treks-provider>
         )}
@@ -544,6 +546,7 @@ export class GrwApp {
             routes={this.routes}
             practices={this.practices}
             labels={this.labels}
+            accessibilities={this.accessibilities}
             ids={this.trekIds}
             signages={this.signages}
           ></grw-trek-provider>

@@ -9,6 +9,7 @@
 
 | Property                      | Attribute                        | Description | Type      | Default     |
 | ----------------------------- | -------------------------------- | ----------- | --------- | ----------- |
+| `accessibilities`             | `accessibilities`                |             | `string`  | `undefined` |
 | `api`                         | `api`                            |             | `string`  | `undefined` |
 | `appHeight`                   | `app-height`                     |             | `string`  | `'100vh'`   |
 | `appWidth`                    | `app-width`                      |             | `string`  | `'100%'`    |

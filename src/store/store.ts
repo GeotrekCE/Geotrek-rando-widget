@@ -105,6 +105,7 @@ const { state, onChange, reset } = createStore<{
   practicesFromProviders: string;
   outdoorPracticesFromProviders: string;
   labelsFromProviders: string;
+  accessibilitiesFromProviders: string;
   trekIdsFromProviders: string;
   outdoorSiteIdsFromProviders: string;
   offlineTreks: boolean;
@@ -191,6 +192,7 @@ const { state, onChange, reset } = createStore<{
   practicesFromProviders: null,
   outdoorPracticesFromProviders: null,
   labelsFromProviders: null,
+  accessibilitiesFromProviders: null,
   trekIdsFromProviders: null,
   outdoorSiteIdsFromProviders: null,
   offlineTreks: false,
